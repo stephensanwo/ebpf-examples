@@ -1,0 +1,1 @@
+This is a protected file for eBPF I/O monitoring demonstration.
